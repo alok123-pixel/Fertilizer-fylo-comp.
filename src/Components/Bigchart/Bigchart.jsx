@@ -1,5 +1,6 @@
 import { useState } from "react"
 import "./Bigchart.css"
+import { data } from "../../result"
 
 import {
   XAxis,
@@ -92,10 +93,16 @@ function Bigchart({
     }
     return false
   })
-  for (let element of chartData) {
-    element["requirement_in_mt_"] = parseFloat(element["requirement_in_mt_"])
-    element["availability_in_mt_"] = parseFloat(element["availability_in_mt_"])
-  }
+  // for (let element of chartData) {
+  //   element["requirement_in_mt_"] = parseFloat(element["requirement_in_mt_"])
+  //   element["availability_in_mt_"] = parseFloat(element["availability_in_mt_"])
+  // }
+
+  chartData = chartData.map((el) => ({
+  ...el,
+  requirement_in_mt_: parseFloat(el.requirement_in_mt_) || 0,
+  availability_in_mt_: parseFloat(el.availability_in_mt_) || 0,
+}));
 
   return (
     <div className="bigchart">

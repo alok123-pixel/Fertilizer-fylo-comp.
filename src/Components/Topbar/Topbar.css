@@ -15,14 +15,12 @@
   justify-content: space-between;
 }
 
-.topLeft{
 
-}
 
 .Logo{
   font-weight: bold;
   font-size: 30px;
-  color: #60AC4A;
+  color: #3de90e;
   cursor: pointer;
 }
 
@@ -57,7 +55,7 @@
   position: absolute;
   top: 5px;
   right: 8px;
-  background-color: red;
+  background-color: rgb(137, 245, 48);
   color: white;
   border-radius: 50%;
   height: 15px;
